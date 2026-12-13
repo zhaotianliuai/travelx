@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Travel X — 支持与隐私 / Support &amp; Privacy</title>
+<style>
+  :root {
+    --bg: #f7f7f9; --card: #ffffff; --text: #1c1c1e; --muted: #6b6b70;
+    --line: #e6e6ea; --accent: #0a84ff;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #0e0e10; --card: #1b1b1e; --text: #f2f2f7; --muted: #a1a1a8; --line: #2a2a2e; }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; padding: 32px 20px 64px;
+    background: var(--bg); color: var(--text);
+    font: 16px/1.65 -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC",
+          "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; }
+  header { text-align: center; margin-bottom: 28px; }
+  .logo {
+    width: 64px; height: 64px; margin: 0 auto 12px;
+    border-radius: 16px; display: grid; place-items: center;
+    background: linear-gradient(145deg, #3aa0ff, #0a6cff); color: #fff;
+    font-size: 26px; font-weight: 700; letter-spacing: -1px;
+  }
+  h1 { font-size: 24px; margin: 0 0 6px; }
+  .tagline { color: var(--muted); font-size: 14px; margin: 0; }
+  section {
+    background: var(--card); border: 1px solid var(--line);
+    border-radius: 16px; padding: 20px 22px; margin: 16px 0;
+  }
+  h2 { font-size: 18px; margin: 0 0 12px; }
+  h3 { font-size: 15px; margin: 18px 0 4px; }
+  p, li { color: var(--text); }
+  ul { padding-left: 20px; margin: 8px 0; }
+  li { margin: 4px 0; }
+  .muted { color: var(--muted); font-size: 14px; }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .lang { text-align: center; margin: 4px 0 20px; font-size: 14px; }
+  .lang a { margin: 0 8px; }
+  hr { border: 0; border-top: 1px solid var(--line); margin: 20px 0; }
+  footer { text-align: center; color: var(--muted); font-size: 13px; margin-top: 28px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="logo">TX</div>
+    <h1>Travel X</h1>
+    <p class="tagline">以足迹丈量世界 · Measure the world, one footprint at a time.</p>
+  </header>
+
+  <p class="lang"><a href="#zh">中文</a> · <a href="#en">English</a></p>
+
+  <!-- ============ 中文 ============ -->
+  <section id="zh">
+    <h2>使用说明</h2>
+
+    <h3>打第一条足迹</h3>
+    <p>打开「地图」页，点右下角的「我在这里」，或长按地图上任意位置。填好名称和日期，点「保存」。</p>
+
+    <h3>国家和城市</h3>
+    <p>添加或编辑足迹时可以填写，<strong>不填也可以</strong>。统计里的「国家和地区」「城市」只统计填了的；没填的归到「未分类」，不计入数字。</p>
+
+    <h3>标签</h3>
+    <p>标签是纯分类，比如「美食」「亲子」「夜景」。在地图页或时间线按标签筛选，能快速找到一类足迹。</p>
+
+    <h3>做成海报</h3>
+    <p>在足迹详情页点分享按钮，可以把这一条做成一张长图；在时间线长按卡片进入多选，可以把多条做成一张长图。</p>
+
+    <h3>搜不到国外的地点？</h3>
+    <p>在中国大陆地区的设备上，地图数据对海外地点支持有限。可以改用「长按地图选点」，或直接输入经纬度。</p>
+
+    <h3>备份很重要</h3>
+    <p>数据只存在这台手机里。请在「设置 → 数据备份」里生成备份，存到「文件」App 或发到电脑。删掉 app 或换手机后，没有备份就找不回来了。</p>
+
+    <hr>
+    <h2>隐私政策</h2>
+    <p><strong>一句话：Travel X 不收集你的任何数据。</strong>没有账号、没有服务器、没有统计埋点。</p>
+
+    <h3>数据存在哪里</h3>
+    <p>你创建的足迹、名称、地点、国家与城市、日期、游记、标签和照片，全部保存在本机 app 的存储中。我们无法访问。</p>
+
+    <h3>位置信息</h3>
+    <p>只有在你点「我在这里」时才会读取位置，用于获取坐标和地名，不会后台追踪。拒绝定位后仍可用「长按地图选点」。</p>
+
+    <h3>照片</h3>
+    <p>使用 iOS 系统照片选择器，只读取你主动选中的照片，保存在 app 内部，不上传。</p>
+
+    <h3>备份</h3>
+    <p>备份由你手动生成，是否保存到「文件」App 或发送到电脑完全由你决定，app 不会自动上传。</p>
+
+    <h3>地图服务</h3>
+    <p>地图与地点搜索使用 Apple MapKit，适用 <a href="https://www.apple.com/legal/privacy/">Apple 隐私政策</a>。</p>
+
+    <h3>儿童</h3>
+    <p>本 app 不面向 13 岁以下儿童，也不主动收集任何人的个人信息。</p>
+
+    <h3>删除数据</h3>
+    <p>删除单条足迹：在详情页点「删除」。删除全部：卸载 app 即可，数据随之消失（删除前请先备份）。</p>
+
+    <p class="muted">最后更新：2026 年 12 月 13 日<br>
+    联系方式：<a href="mailto:travelx.support@example.com">travelx.support@example.com</a></p>
+  </section>
+
+  <!-- ============ English ============ -->
+  <section id="en">
+    <h2>How to use</h2>
+
+    <h3>Add your first footprint</h3>
+    <p>Open the Map tab and tap “I'm here” at the bottom right, or long-press anywhere on the map. Add a name and date, then tap Save.</p>
+
+    <h3>Country and city</h3>
+    <p>You can fill them in when adding or editing a footprint — <strong>they are optional</strong>. Statistics only count filled values; the rest go to “Unclassified” and are not counted.</p>
+
+    <h3>Tags</h3>
+    <p>Tags are simple categories such as food, family or night views. Filter by tag on the map or timeline to find a group of footprints.</p>
+
+    <h3>Create a poster</h3>
+    <p>On a footprint's detail page, tap the share button to make a long poster of it. On the timeline, long-press a card to select several and make one poster.</p>
+
+    <h3>Can’t find places abroad?</h3>
+    <p>On devices in mainland China, map data has limited coverage abroad. Long-press the map to pick a spot, or enter coordinates directly.</p>
+
+    <h3>Back up regularly</h3>
+    <p>Your data lives only on this phone. Use Settings → Backup to create a backup and save it to Files or send it to your computer. If you delete the app or switch phones, it cannot be recovered without a backup.</p>
+
+    <hr>
+    <h2>Privacy Policy</h2>
+    <p><strong>In one sentence: Travel X collects nothing.</strong> No account, no server, no analytics.</p>
+
+    <h3>Where your data lives</h3>
+    <p>Every footprint, name, place, country and city, date, journal, tag and photo is stored in the app's local storage on your device. We cannot access it.</p>
+
+    <h3>Location</h3>
+    <p>Location is read only when you tap “I'm here”, to get coordinates and a place name. It is never tracked in the background. If you deny access, long-pressing the map still works.</p>
+
+    <h3>Photos</h3>
+    <p>The app uses the iOS system photo picker and reads only the photos you select. They are stored inside the app and never uploaded.</p>
+
+    <h3>Backups</h3>
+    <p>Backups are created only when you ask for one; whether you save or send the file is up to you. The app never uploads it automatically.</p>
+
+    <h3>Maps</h3>
+    <p>Map display and search use Apple MapKit and are subject to <a href="https://www.apple.com/legal/privacy/">Apple’s privacy policy</a>.</p>
+
+    <h3>Children</h3>
+    <p>This app is not directed to children under 13 and does not knowingly collect personal information from anyone.</p>
+
+    <h3>Deleting your data</h3>
+    <p>Delete a footprint from its detail page. To remove everything, delete the app — data goes with it (please back up first).</p>
+
+    <p class="muted">Last updated: December 13, 2026<br>
+    Contact: <a href="mailto:travelx.support@example.com">travelx.support@example.com</a></p>
+  </section>
+
+  <footer>© 2026 Travel X</footer>
+</div>
+</body>
+</html>
